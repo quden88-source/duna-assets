@@ -1,0 +1,19 @@
+{
+  "name": "두나 자산현황",
+  "short_name": "두나자산",
+  "description": "우리 부부 자산현황 관리 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F5F9",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
